@@ -70,7 +70,7 @@
     <span class="brand-mark"><img src="assets/logo-light.png" alt=""></span>
     <span class="brand-text"><strong>EasyTier Go</strong><small>Minecraft Mod</small></span>
   </a>
-  <div class="version-line"><span class="version-pill">v2.0.2</span><span>FORGE / FABRIC</span></div>
+  <div class="version-line"><span class="version-pill">v2.0.3</span><span>FORGE / FABRIC</span></div>
 
   <nav class="nav" id="nav" aria-label="页面导航">
     <a class="nav-link active" href="#overview" data-nav="overview"><svg class="icon"><use href="#i-grid"/></svg>概览</a>
@@ -526,12 +526,12 @@
             <div class="code-head">
               <span class="mc-dots" aria-hidden="true"><i></i><i></i><i></i></span>
               <span>mods /</span>
-              <button class="copy-btn" type="button" data-copy="easytier_go-forge-2.0.2.jar
-easytier-go-fabric-2.0.2.jar
+              <button class="copy-btn" type="button" data-copy="easytier_go-forge-2.0.3.jar
+easytier-go-fabric-2.0.3.jar
 fabric-api-0.92.1+1.20.1.jar"><svg class="icon"><use href="#i-copy"/></svg>复制</button>
             </div>
-            <pre><code><span class="b">easytier_go-forge-2.0.2.jar</span>  <span class="c"># Forge 1.20.1</span>
-<span class="b">easytier-go-fabric-2.0.2.jar</span> <span class="c"># Fabric 1.20.1</span>
+            <pre><code><span class="b">easytier_go-forge-2.0.3.jar</span>  <span class="c"># Forge 1.20.1</span>
+<span class="b">easytier-go-fabric-2.0.3.jar</span> <span class="c"># Fabric 1.20.1</span>
 <span class="b">fabric-api-0.92.1+1.20.1.jar</span> <span class="c"># Fabric API</span></code></pre>
           </div>
 
@@ -597,11 +597,12 @@ fabric-api-0.92.1+1.20.1.jar"><svg class="icon"><use href="#i-copy"/></svg>复�
       <div class="section-head reveal">
         <span class="eyebrow">06 / COMPATIBILITY</span>
         <h2>选对版本，<em>直接出发</em>。</h2>
-        <p>当前版本 2.0.2，面向 Minecraft 1.20.1。Forge 与 Fabric 两个加载器都提供独立构建，功能保持一致。</p>
+        <p>当前版本 2.0.3，面向 Minecraft 1.20.1。Forge 与 Fabric 两个加载器都提供独立构建，功能保持一致。</p>
       </div>
 
       <div class="code-note reveal" style="margin:0 0 18px">
-        <b>v2.0.2 更新：</b>新增完整语言包（简体中文 / 英文，170 个翻译键，界面与命令反馈全部本地化）；修复暂停菜单等界面按钮错位——不再比较按钮显示文本，改为按原版翻译键 + 几何结构定位并做重叠检测，整屏占满时退化为角落按钮。<br>
+        <b>v2.0.3 更新：</b>稳定性修复——Fabric 端世界自启动不再阻塞服务器主线程（改为后台线程，核心未下载时跳过），新增 <code>stopFast()</code> 让退出耗时从「N×5 秒 + 3 秒」降到 ≤1 秒；控件树遍历加去重与深度上限、全部界面注入加异常保护，<b>模组不会再弄崩游戏</b>。<br>
+        <b>v2.0.2：</b>新增完整语言包（简体中文 / 英文，170 个翻译键，界面与命令反馈全部本地化）；修复暂停菜单等界面按钮错位——不再比较按钮显示文本，改为按原版翻译键 + 几何结构定位并做重叠检测，整屏占满时退化为角落按钮。<br>
         <b>v2.0.1：</b>修复连接虚拟 IP 时“刚连上就断开”——连接前依次等待 EasyTier 启动、本机虚拟 IP、目标节点进入 <code>peer</code> / <code>route</code>，再建立本地转发并做端到端探活，失败自动重试；新增独立自动连接配置页与进入多人联机页自动启动。
       </div>
 
@@ -617,17 +618,17 @@ fabric-api-0.92.1+1.20.1.jar"><svg class="icon"><use href="#i-copy"/></svg>复�
             <div><h3>EasyTier Go · Forge</h3><p>MINECRAFT 1.20.1 / FORGE 47.x</p></div>
           </div>
           <div class="download-meta">
-            <div><small>MOD VERSION</small><b>2.0.2</b></div>
-            <div><small>FILE SIZE</small><b>255 KB</b></div>
+            <div><small>MOD VERSION</small><b>2.0.3</b></div>
+            <div><small>FILE SIZE</small><b>256 KB</b></div>
             <div><small>JAVA</small><b>17+</b></div>
             <div><small>LICENSE</small><b>MIT</b></div>
           </div>
           <div class="download-actions">
-            <a class="btn-sm primary" href="downloads/easytier_go-forge-2.0.2.jar" download><svg class="icon"><use href="#i-download"/></svg>下载模组</a>
-            <a class="btn-sm" href="downloads/easytier_go-forge-2.0.2-source.zip" download><svg class="icon"><use href="#i-doc"/></svg>源代码</a>
+            <a class="btn-sm primary" href="downloads/easytier_go-forge-2.0.3.jar" download><svg class="icon"><use href="#i-download"/></svg>下载模组</a>
+            <a class="btn-sm" href="downloads/easytier_go-forge-2.0.3-source.zip" download><svg class="icon"><use href="#i-doc"/></svg>源代码</a>
             <a class="btn-sm" href="https://modrinth.com/project/easytier-go" target="_blank" rel="noreferrer">发布页<svg class="icon"><use href="#i-external"/></svg></a>
           </div>
-          <div class="sha-line"><span>SHA256</span><code>12e90ea591eacb3e1c2658605b2891c3fedf96eb73098c0009de37642a2e92ae</code><button type="button" data-copy="12e90ea591eacb3e1c2658605b2891c3fedf96eb73098c0009de37642a2e92ae" aria-label="复制 SHA256"><svg class="icon" style="width:12px;height:12px"><use href="#i-copy"/></svg></button></div>
+          <div class="sha-line"><span>SHA256</span><code>5088e2769f3d0df3b0d9698706272ca04bc142f982d7db4f6e41f81613857625</code><button type="button" data-copy="5088e2769f3d0df3b0d9698706272ca04bc142f982d7db4f6e41f81613857625" aria-label="复制 SHA256"><svg class="icon" style="width:12px;height:12px"><use href="#i-copy"/></svg></button></div>
         </article>
 
         <article class="download-card reveal" style="--d:.06s">
@@ -636,17 +637,17 @@ fabric-api-0.92.1+1.20.1.jar"><svg class="icon"><use href="#i-copy"/></svg>复�
             <div><h3>EasyTier Go · Fabric</h3><p>MINECRAFT 1.20.1 / LOADER ≥ 0.15.0</p></div>
           </div>
           <div class="download-meta">
-            <div><small>MOD VERSION</small><b>2.0.2</b></div>
-            <div><small>FILE SIZE</small><b>203 KB</b></div>
+            <div><small>MOD VERSION</small><b>2.0.3</b></div>
+            <div><small>FILE SIZE</small><b>205 KB</b></div>
             <div><small>DEPENDS</small><b>Fabric API</b></div>
             <div><small>JAVA</small><b>17+</b></div>
           </div>
           <div class="download-actions">
-            <a class="btn-sm primary" href="downloads/easytier-go-fabric-2.0.2.jar" download><svg class="icon"><use href="#i-download"/></svg>下载模组</a>
-            <a class="btn-sm" href="downloads/easytier-go-fabric-2.0.2-source.zip" download><svg class="icon"><use href="#i-doc"/></svg>源代码</a>
+            <a class="btn-sm primary" href="downloads/easytier-go-fabric-2.0.3.jar" download><svg class="icon"><use href="#i-download"/></svg>下载模组</a>
+            <a class="btn-sm" href="downloads/easytier-go-fabric-2.0.3-source.zip" download><svg class="icon"><use href="#i-doc"/></svg>源代码</a>
             <a class="btn-sm" href="https://modrinth.com/project/easytier-go" target="_blank" rel="noreferrer">发布页<svg class="icon"><use href="#i-external"/></svg></a>
           </div>
-          <div class="sha-line"><span>SHA256</span><code>05e45ae9687834de3b09a4a4ba508f1c9f563e4a3da60b959856dbfa7c8037bd</code><button type="button" data-copy="05e45ae9687834de3b09a4a4ba508f1c9f563e4a3da60b959856dbfa7c8037bd" aria-label="复制 SHA256"><svg class="icon" style="width:12px;height:12px"><use href="#i-copy"/></svg></button></div>
+          <div class="sha-line"><span>SHA256</span><code>e740ce758dc734f8a063ca5a53f4f70cfba6634e06d332e518444eb2641ac560</code><button type="button" data-copy="e740ce758dc734f8a063ca5a53f4f70cfba6634e06d332e518444eb2641ac560" aria-label="复制 SHA256"><svg class="icon" style="width:12px;height:12px"><use href="#i-copy"/></svg></button></div>
         </article>
       </div>
 
@@ -717,9 +718,13 @@ fabric-api-0.92.1+1.20.1.jar"><svg class="icon"><use href="#i-copy"/></svg>复�
           <button class="faq-q" type="button" aria-expanded="false">关闭游戏后 EasyTier 会继续运行吗？<svg class="icon"><use href="#i-plus"/></svg></button>
           <div class="faq-a"><div><p>关闭游戏时模组会自动停止 EasyTier 进程。如果遇到异常退出留下的残留进程，可以在配置界面点击“清理进程”，或在服务器上使用对应的清理操作。</p></div></div>
         </div>
+        <div class="faq-item reveal" style="--d:.19s">
+          <button class="faq-q" type="button" aria-expanded="false">装了本模组后游戏崩溃，是模组的问题吗？<svg class="icon"><use href="#i-plus"/></svg></button>
+          <div class="faq-a"><div><p>先看崩溃报告末尾的 <code>Suspected Mods</code>，以及在堆栈里能否搜到 <code>com.easytier</code>：搜不到就与本模组无关。常见误判是 <b>Starlight（星光）+ Create（机械动力）</b> 同时安装时，渲染机械装置会抛 <code>IllegalStateException</code>（<code>BlockStarLightEngine.initNibble</code> ← <code>VirtualRenderWorld.runLightEngine</code>），移除或更新 Starlight / Create 即可。本模组的界面注入与自动启动都已加异常保护，注入失败只会写一条日志，不会让游戏崩溃。</p></div></div>
+        </div>
         <div class="faq-item reveal" style="--d:.21s">
           <button class="faq-q" type="button" aria-expanded="false">支持哪些 Minecraft 版本和加载器？<svg class="icon"><use href="#i-plus"/></svg></button>
-          <div class="faq-a"><div><p>当前 2.0.2 版本面向 Minecraft <code>1.20.1</code>，提供 Forge 47.x 与 Fabric（Loader ≥ 0.15.0 + Fabric API）两个构建。其他版本请关注项目发布页。</p></div></div>
+          <div class="faq-a"><div><p>当前 2.0.3 版本面向 Minecraft <code>1.20.1</code>，提供 Forge 47.x 与 Fabric（Loader ≥ 0.15.0 + Fabric API）两个构建。其他版本请关注项目发布页。</p></div></div>
         </div>
       </div>
     </div>
@@ -744,7 +749,7 @@ fabric-api-0.92.1+1.20.1.jar"><svg class="icon"><use href="#i-copy"/></svg>复�
       </div>
       <div class="footer-bottom">
         <span>© <span id="year">2026</span> EasyTier Go · MIT License · 非 Mojang / Microsoft 官方产品</span>
-        <span><code>Minecraft 1.20.1</code> · Forge / Fabric · v2.0.2</span>
+        <span><code>Minecraft 1.20.1</code> · Forge / Fabric · v2.0.3</span>
       </div>
     </div>
   </footer>
