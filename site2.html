@@ -601,7 +601,7 @@ fabric-api-0.92.1+1.20.1.jar"><svg class="icon"><use href="#i-copy"/></svg>复�
       </div>
 
       <div class="code-note reveal" style="margin:0 0 18px">
-        <b>v2.0.4 更新：</b>自动启动改为进入「多人游戏」界面时触发；多人游戏界面不再有任何 EasyTier 按钮，入口统一到 <b>选项 → 「完成」按钮正下方的 EasyTier 联机自动启动</b>；修复专用服务器世界自启动失效（V2.0.3 回归）——没有图形界面的服务端现在会在后台自动下载核心并启动；同时修复 <code>/easytier start</code> 首次使用时在服务器线程同步下载、可能触发 <code>max-tick-time</code> 看门狗退出的问题。<br>
+        <b>v2.0.4 更新：</b>修复 Forge 端「无法连接至服务器」根因——mixin 未在 mods.toml 注册导致虚拟 IP 拦截从未生效；自动启动改为进入「多人游戏」界面时触发；多人游戏界面不再有任何 EasyTier 按钮，入口统一到 <b>选项 → 「完成」按钮正下方的 EasyTier 联机自动启动</b>；修复专用服务器世界自启动失效（V2.0.3 回归）——没有图形界面的服务端现在会在后台自动下载核心并启动；同时修复 <code>/easytier start</code> 首次使用时在服务器线程同步下载、可能触发 <code>max-tick-time</code> 看门狗退出的问题。<br>
         <b>v2.0.3：</b>稳定性修复——Fabric 端世界自启动不再阻塞服务器主线程（改为后台线程，核心未下载时跳过），新增 <code>stopFast()</code> 让退出耗时从「N×5 秒 + 3 秒」降到 ≤1 秒；控件树遍历加去重与深度上限、全部界面注入加异常保护，<b>模组不会再弄崩游戏</b>。<br>
         <b>v2.0.2：</b>新增完整语言包（简体中文 / 英文，170 个翻译键，界面与命令反馈全部本地化）；修复暂停菜单等界面按钮错位——不再比较按钮显示文本，改为按原版翻译键 + 几何结构定位并做重叠检测，整屏占满时退化为角落按钮。<br>
         <b>v2.0.1：</b>修复连接虚拟 IP 时“刚连上就断开”——连接前依次等待 EasyTier 启动、本机虚拟 IP、目标节点进入 <code>peer</code> / <code>route</code>，再建立本地转发并做端到端探活，失败自动重试；新增独立自动连接配置页与进入多人联机页自动启动。
@@ -620,7 +620,7 @@ fabric-api-0.92.1+1.20.1.jar"><svg class="icon"><use href="#i-copy"/></svg>复�
           </div>
           <div class="download-meta">
             <div><small>MOD VERSION</small><b>2.0.4</b></div>
-            <div><small>FILE SIZE</small><b>257 KB</b></div>
+            <div><small>FILE SIZE</small><b>258 KB</b></div>
             <div><small>JAVA</small><b>17+</b></div>
             <div><small>LICENSE</small><b>MIT</b></div>
           </div>
@@ -629,7 +629,7 @@ fabric-api-0.92.1+1.20.1.jar"><svg class="icon"><use href="#i-copy"/></svg>复�
             <a class="btn-sm" href="downloads/easytier_go-forge-2.0.4-source.zip" download><svg class="icon"><use href="#i-doc"/></svg>源代码</a>
             <a class="btn-sm" href="https://modrinth.com/project/easytier-go" target="_blank" rel="noreferrer">发布页<svg class="icon"><use href="#i-external"/></svg></a>
           </div>
-          <div class="sha-line"><span>SHA256</span><code>18dac5126ccc940dd61c82fbff41efc48889fedd8cd10c8d04576dd165110627</code><button type="button" data-copy="18dac5126ccc940dd61c82fbff41efc48889fedd8cd10c8d04576dd165110627" aria-label="复制 SHA256"><svg class="icon" style="width:12px;height:12px"><use href="#i-copy"/></svg></button></div>
+          <div class="sha-line"><span>SHA256</span><code>7c552797f478f316e7d19cd882855823fdb8c23f5f224f8e9b8314fec8d7c6a4</code><button type="button" data-copy="7c552797f478f316e7d19cd882855823fdb8c23f5f224f8e9b8314fec8d7c6a4" aria-label="复制 SHA256"><svg class="icon" style="width:12px;height:12px"><use href="#i-copy"/></svg></button></div>
         </article>
 
         <article class="download-card reveal" style="--d:.06s">
@@ -639,7 +639,7 @@ fabric-api-0.92.1+1.20.1.jar"><svg class="icon"><use href="#i-copy"/></svg>复�
           </div>
           <div class="download-meta">
             <div><small>MOD VERSION</small><b>2.0.4</b></div>
-            <div><small>FILE SIZE</small><b>203 KB</b></div>
+            <div><small>FILE SIZE</small><b>204 KB</b></div>
             <div><small>DEPENDS</small><b>Fabric API</b></div>
             <div><small>JAVA</small><b>17+</b></div>
           </div>
@@ -648,7 +648,7 @@ fabric-api-0.92.1+1.20.1.jar"><svg class="icon"><use href="#i-copy"/></svg>复�
             <a class="btn-sm" href="downloads/easytier-go-fabric-2.0.4-source.zip" download><svg class="icon"><use href="#i-doc"/></svg>源代码</a>
             <a class="btn-sm" href="https://modrinth.com/project/easytier-go" target="_blank" rel="noreferrer">发布页<svg class="icon"><use href="#i-external"/></svg></a>
           </div>
-          <div class="sha-line"><span>SHA256</span><code>d64b66bf12923133281d11a9086de1df4855b55bcd7d7dbac505ae07e2002c5b</code><button type="button" data-copy="d64b66bf12923133281d11a9086de1df4855b55bcd7d7dbac505ae07e2002c5b" aria-label="复制 SHA256"><svg class="icon" style="width:12px;height:12px"><use href="#i-copy"/></svg></button></div>
+          <div class="sha-line"><span>SHA256</span><code>b4432d11c60c3229cf9946cd9141eb2dbcb5a67cf917f659aac87210f6d163e3</code><button type="button" data-copy="b4432d11c60c3229cf9946cd9141eb2dbcb5a67cf917f659aac87210f6d163e3" aria-label="复制 SHA256"><svg class="icon" style="width:12px;height:12px"><use href="#i-copy"/></svg></button></div>
         </article>
       </div>
 
